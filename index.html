@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sahabatku — Gemini</title>
+  <title>Sahabatku — Kawan Rapat</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -48,9 +48,9 @@
 <body>
   <div class="kad">
     <h1>Sahabatku</h1>
-    <p>Ruang latihan laman web dengan draf jawapan yang dijana bersama Gemini.</p>
+    <p>Yeehaw mari kita mulakan perbualan ini.</p>
 
-    <label for="soalan">Tulis draf soalan atau topik:</label>
+    <label for="soalan">YEEEEEEEEEEHAAAAAAWWWWWWWWWWWW:</label>
     <textarea id="soalan" rows="4" placeholder="Contoh: Cadangkan isi untuk arkib blog..."></textarea>
     <button id="btnJana" type="button">Jana Draf Tempatan</button>
 
@@ -65,13 +65,5 @@
     btn.addEventListener("click", () => {
       const teks = textarea.value.trim();
       if (!teks) {
-        output.textContent = "Sila tulis soalan atau topik dahulu.";
+        output.textContent = "Tanyakan Persoalan kepada Sahabat Anda!.";
         return;
-      }
-      output.textContent =
-        "Draf tempatan untuk: \"" + teks + "\"\n\n" +
-        "Salin soalan ini ke chat Gemini, kemudian tampal jawapan terbaik ke dalam seksyen artikel halaman kamu.";
-    });
-  </script>
-</body>
-</html>
